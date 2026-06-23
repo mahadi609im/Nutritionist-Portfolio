@@ -56,7 +56,7 @@ const Appointment = () => {
             </p>
           </div>
 
-          {/* Added Information Panel */}
+          {/* Added Information */}
           <div className="bg-(--color-base-300) p-6 rounded-2xl border border-(--color-border-light)">
             <h4 className="text-sm font-bold text-(--color-base-content) mb-4">
               Preparation Checklist:
@@ -64,7 +64,7 @@ const Appointment = () => {
             <ul className="text-[12px] text-(--color-text-muted) space-y-2 list-disc list-inside">
               <li>Have your recent medical reports ready.</li>
               <li>Mention any existing health conditions or allergies.</li>
-              <li>List of your current medications (if any).</li>
+              <li>List of your current medications (if any ?).</li>
               <li>A brief note on your current eating habits.</li>
             </ul>
           </div>
