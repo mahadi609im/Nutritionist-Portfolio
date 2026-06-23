@@ -53,4 +53,4 @@ To run this project locally:
 
 1. **Clone the repo:**
 ```bash
-   git clone [https://github.com/your-username/nutrisync-saima-jahan.git](https://github.com/your-username/nutrisync-saima-jahan.git)
+   git clone [[https://github.com/your-username/nutrisync-saima-jahan.git](https://github.com/your-username/nutrisync-saima-jahan.git](https://github.com/mahadi609im/Nutritionist-Portfolio.git))
