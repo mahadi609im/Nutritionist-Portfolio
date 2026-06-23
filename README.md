@@ -51,6 +51,7 @@ The platform features an integrated schedule management system for:
 ## 🚀 Getting Started
 To run this project locally:
 
-1. **Clone the repo:**
+### 1. Clone the Repository
 ```bash
-   git clone [[https://github.com/your-username/nutrisync-saima-jahan.git](https://github.com/your-username/nutrisync-saima-jahan.git](https://github.com/mahadi609im/Nutritionist-Portfolio.git))
+git clone [https://github.com/mahadi609im/Nutritionist-Portfolio.git](https://github.com/mahadi609im/Nutritionist-Portfolio.git)
+cd Nutritionist-Portfolio
